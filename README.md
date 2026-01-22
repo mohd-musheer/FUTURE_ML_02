@@ -4,9 +4,9 @@ Machine Learning Task 2 – Future Interns (2026)
 
 🔗 Project Links 
 
-🌐 Live Demo: 
+🌐 Live Demo: https://support-ticket-classifier-89hj.onrender.com
 
-🐳 Docker Image: 
+🐳 Docker Image: https://hub.docker.com/r/mohdmusheer/support-ticket-classifier
 
 🔗 LinkedIn: https://www.linkedin.com/in/mohdmusheer/
 
